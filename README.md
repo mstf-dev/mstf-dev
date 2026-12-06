@@ -35,10 +35,13 @@ I believe meaningful progress comes from showing up consistently, staying focuse
 ## 💻 Tech Stack
 
 - Python
+- SQL
 - NumPy
 - Pandas
 - Matplotlib
 - Scikit-learn
+- PyTorch
+- SQLite
 - Git
 - GitHub
 
