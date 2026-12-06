@@ -65,9 +65,8 @@ A command-line password manager built with Python using modular programming and 
 
 ## 📚 Currently Learning
 
-- SQL
+- API
 - Power BI
-- Deep Learning
 
 ---
 
